@@ -1,6 +1,8 @@
 # my_first_app
 
-A new Flutter project.
+Flutter To-Do List app — add, edit, delete, and mark tasks complete.
+
+**GitHub:** [github.com/Patma12/my_first_app](https://github.com/Patma12/my_first_app)
 
 ## Getting Started
 
